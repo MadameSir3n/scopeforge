@@ -1,5 +1,7 @@
 # ScopeForge
 
+[![tests](https://github.com/MadameSir3n/scopeforge/actions/workflows/tests.yml/badge.svg)](https://github.com/MadameSir3n/scopeforge/actions/workflows/tests.yml)
+
 A scope management library and CLI for bug bounty hunters that parses targets from any format, validates legal boundaries in real time, and prevents accidental out-of-scope testing.
 
 > **Hiring/portfolio quick view:** see [PORTFOLIO.md](PORTFOLIO.md) for a recruiter-friendly case study of the Python security tooling, scope validation, testing, and safety-first automation demonstrated in this repository.
@@ -26,7 +28,7 @@ ScopeForge ingests raw scope definitions from any format or platform, normalizes
 ## Tech Stack
 
 - **Python** — all logic
-- **click** — CLI interface
+- **argparse** — CLI interface
 - **JSON** — scope storage and platform adapters
 - **pytest** — 34-test suite covering parsing, validation, and lifecycle
 
@@ -64,8 +66,6 @@ python -m pytest tests/ -v
 ## Known Limitations
 
 - Platform import adapters (HackerOne, Bugcrowd) require live API keys for full sync
-- Some components are still being refined
-- This is an active development system
 
 ## Sample Test Output
 

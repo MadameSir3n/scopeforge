@@ -1,5 +1,5 @@
 """
-Scope Import/Export Module for ThornCipher
+Scope Import/Export Module for ScopeForge
 
 This module provides functionality to import and export scope configurations
 from various formats and external sources.

@@ -43,7 +43,7 @@ class ScopeManager:
     Manages the full lifecycle of scopes, including creation, updating, and deletion.
     """
 
-    def __init__(self, data_dir: str = "thorncipher/data/scope_forge"):
+    def __init__(self, data_dir: str = "data/scope_forge"):
         self.data_dir = Path(data_dir)
         self.data_dir.mkdir(parents=True, exist_ok=True)
         self.scopes_file = self.data_dir / "scopes.json"

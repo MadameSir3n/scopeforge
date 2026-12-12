@@ -33,6 +33,9 @@ setup(
         "requests>=2.25.0",
         "python-dateutil>=2.8.0",
         "urllib3>=1.26.0",
+        "PyYAML>=6.0",
+        "dnspython>=2.0.0",
+        "python-whois>=0.8.0",
     ],
     extras_require={
         "dev": [
